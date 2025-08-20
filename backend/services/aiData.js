@@ -10,7 +10,7 @@ const getImageBase64 = (filePath) => {
             mimeType: "image/jpeg",
         },
     };
-};
+}; 
 
 export const analyzeComplaintImages = async (imagePaths = []) => {
     const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
